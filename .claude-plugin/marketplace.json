@@ -1,0 +1,23 @@
+{
+  "name": "furkankly",
+  "description": "Furkan Kalaycioglu's plugins for Claude Code",
+  "owner": {
+    "name": "Furkan Kalaycioglu",
+    "url": "https://github.com/furkankly"
+  },
+  "plugins": [
+    {
+      "name": "ligament",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/furkankly/ligament.git",
+        "path": "mod"
+      },
+      "description": "Draws the mermaid flowcharts and state diagrams an agent writes, in the transcript where they stood, and opens them as a canvas",
+      "homepage": "https://ligament.furkankly.dev",
+      "repository": "https://github.com/furkankly/ligament",
+      "license": "MIT",
+      "keywords": ["mermaid", "diagram", "graph", "flowchart", "canvas"]
+    }
+  ]
+}
