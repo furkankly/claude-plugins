@@ -18,7 +18,13 @@
       "homepage": "https://ligament.furkankly.dev",
       "repository": "https://github.com/furkankly/ligament",
       "license": "MIT",
-      "keywords": ["mermaid", "diagram", "graph", "flowchart", "canvas"]
+      "keywords": [
+        "mermaid",
+        "diagram",
+        "graph",
+        "flowchart",
+        "canvas"
+      ]
     }
   ]
 }
