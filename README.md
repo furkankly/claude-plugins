@@ -1,10 +1,10 @@
-# plugins
+# claude-plugins
 
 My plugins for [Claude Code](https://claude.com/claude-code), as one
 marketplace. Add it once, and install any of them by name.
 
 ```bash
-claude plugin marketplace add furkankly/plugins
+claude plugin marketplace add furkankly/claude-plugins
 ```
 
 ## Plugins
@@ -15,7 +15,8 @@ claude plugin marketplace add furkankly/plugins
 
 ### ligament
 
-The plugin runs an engine that is installed on its own, with a Rust toolchain:
+The plugin runs an engine that is installed on its own, with a Rust toolchain
+(or `brew install furkankly/tap/ligament`):
 
 ```bash
 cargo install ligament
@@ -29,7 +30,7 @@ canvas's keys, how versions are counted, and its options.
 
 ```bash
 claude plugin marketplace update furkankly
-claude plugin update ligament@furkankly
+claude plugin update ligament
 ```
 
 Claude Code does not update a marketplace it did not ship with unless asked

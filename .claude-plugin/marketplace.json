@@ -11,9 +11,10 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/furkankly/ligament.git",
-        "path": "mod"
+        "path": "mod",
+        "ref": "v0.1.0"
       },
-      "description": "Draws the mermaid flowcharts and state diagrams an agent writes, in the transcript where they stood, and opens them as a canvas",
+      "description": "Draws the graphs an agent writes in the transcript where they stood, and opens them as a canvas you can rewire and hand back",
       "homepage": "https://ligament.furkankly.dev",
       "repository": "https://github.com/furkankly/ligament",
       "license": "MIT",
